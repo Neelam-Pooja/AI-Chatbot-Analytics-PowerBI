@@ -108,7 +108,7 @@ Performed data validation and consistency checks before finalizing the dashboard
 | Total Registered Users | 300 |
 | Duplicate Conversation IDs | 0 |
 | Unique Conversation Statuses | 2 |
-| Blank CSAT Ratings | 48 |
+| Blank CSAT Ratings | 138 |
 
 Additional validation included checking category-wise counts, channel-wise counts, user distribution, KPI calculations, and dashboard filtering.
 
